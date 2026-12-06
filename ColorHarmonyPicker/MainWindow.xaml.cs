@@ -265,13 +265,13 @@ public partial class MainWindow : Window
               $"({_light.V * 100:0}%) how far the highlights can climb. Shifts are measured on this RYB wheel; positive " +
               "turns counter-clockwise.";
 
-        BottomHeader.Text = "SHADING RAMP  ·  deepest shadow → highlight  ·  click a swatch to copy its value";
+        BottomHeader.Text = "SHADING RAMP  ·  deepest shadow → highlight  ·  hue shifts in RYB degrees  ·  click a swatch to copy its value";
         BuildBar(_shades.Select(s => (s.Color.ToColor(), 1d, s.Step.ToString(), $"{s.Step}. {s.Label}")));
         Swatches.ItemsSource = _shades
             .Select(s =>
             {
                 var c = s.Color.ToColor();
-                return new SwatchItem(new SolidColorBrush(c), Format(c), $"{s.Label} · RYB {FormatShift(s.HueShift)}");
+                return new SwatchItem(new SolidColorBrush(c), Format(c), $"{s.Label} · {FormatShift(s.HueShift)}");
             })
             .ToList();
     }
