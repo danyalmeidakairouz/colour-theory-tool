@@ -1,0 +1,9 @@
+# Build output
+bin/
+obj/
+*.user
+.vs/
+
+# Shareable builds (attach to a GitHub release instead)
+share/*.zip
+share/**/*.exe

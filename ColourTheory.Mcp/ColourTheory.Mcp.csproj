@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <!-- WPF only for System.Windows.Media.Color used by the shared colour maths -->
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>ColourTheory.Mcp</AssemblyName>
+    <RootNamespace>ColourTheory.Mcp</RootNamespace>
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\ColorHarmonyPicker\ColorMath.cs" Link="Shared\ColorMath.cs" />
+    <Compile Include="..\ColorHarmonyPicker\Harmonies.cs" Link="Shared\Harmonies.cs" />
+    <Compile Include="..\ColorHarmonyPicker\Shading.cs" Link="Shared\Shading.cs" />
+    <Compile Include="..\ColorHarmonyPicker\ApiModel.cs" Link="Shared\ApiModel.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+    <PackageReference Include="ModelContextProtocol" Version="2.4.1" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>ColourTheory</AssemblyName>
+    <RootNamespace>ColorHarmonyPicker</RootNamespace>
+    <Product>Colour Theory</Product>
+    <AssemblyTitle>Colour Theory</AssemblyTitle>
+    <!-- Fluent ThemeMode is flagged experimental -->
+    <NoWarn>$(NoWarn);WPF0001</NoWarn>
+  </PropertyGroup>
+
+</Project>
