@@ -143,3 +143,7 @@ The hue ring is the painter's red-yellow-blue (RYB) wheel, and every hue angle i
 
 - **Hue convention:** the `H` value and the API's `hue` fields are RGB/HSB degrees (Photoshop's wheel), even though the ring is laid out as RYB.
 - **Wheel layout:** red sits at 3 o'clock and hue increases counter-clockwise. Shading hue shifts are reported in RYB degrees, with positive meaning counter-clockwise.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
